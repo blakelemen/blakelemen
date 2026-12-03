@@ -1,4 +1,4 @@
-## Hi there 👋 I'm Blake. Here to learn how to make a disc golf simulator game using the TechDisc API that collects throw data from a sensor attached to a golf disc.
+## Hi there 👋 I'm Blake. Learning how to build a disc golf simulator game using the TechDisc API that collects throw data from a sensor attached to a golf disc.
 
 <!--
 **blakelemen/blakelemen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
